@@ -38,7 +38,7 @@ Status atualizado para COMPLETED
 
 ```bash
 # Clone o repositório
-git clone https://github.com/seu-usuario/order-management.git
+git clone https://github.com/PeBatista84/order-management.git
 cd order-management
 
 # Instale as dependências
